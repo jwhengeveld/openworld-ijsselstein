@@ -1,0 +1,32 @@
+<!-- gemaakt met uitgeven; haal deze regel weg als je het zelf wilt bijhouden -->
+# IJsselstein
+
+Heel IJsselstein, met de oude binnenstad, de twee Nicolaaskerken, molen De Windotter, tram 21 en de hoge zendmast.
+
+[![Speel deze stad](knop.svg)](https://jwhengeveld.github.io/openworld-engine/spel/?pakket=jwhengeveld/openworld-ijsselstein)
+
+Versie 1.3.0, 35 MB. Gemaakt door Jan Willem Hengeveld voor de [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
+
+## Spelen
+
+Klik op de knop, of open het spel en kies bij Instellingen "Bijwerken of iets toevoegen", dan "Stad of spel van iemand anders toevoegen". Vul `jwhengeveld/openworld-ijsselstein` in.
+
+Dit pakket bevat eigen code. Die draait in het spel bij de speler en kan alles wat het spel kan. De speler ziet dat voor het toevoegen en kan de code bij Instellingen uitzetten.
+
+## Voor de maker
+
+1. Wijzig wat je wilt en hoog `versie` op in `pack.json` en `stad.json`.
+2. Draai in de map van de engine `node tools/compileer.mjs uitgeven <deze map>` en daarna `node tools/compileer.mjs nakijken <deze map>`. Zonder de eerste stap kloppen de controlegetallen niet meer.
+3. Push. Zet eenmalig GitHub Pages aan: Settings, Pages, Deploy from a branch, `main`, `/ (root)`. Het pakket staat dan op `https://jwhengeveld.github.io/openworld-ijsselstein/`.
+4. Zet eenmalig bij About (het tandwiel op de voorpagina van de repository) het onderwerp `openworld-stad`. Dan verschijnt het vanzelf in het spel in de lijst van anderen. Goedkeuring is niet nodig.
+
+## Bronnen en licentie
+
+- BGT, BAG, AHN en luchtfoto: Kadaster, PDOK en Het Waterschapshuis
+- Kaartgegevens: © OpenStreetMap-bijdragers (ODbL)
+
+- gegevens: zie bronvermelding
+- code: zie LICENSE
+- beelden: zie LICENSE
+
+Zie ook `LICENSE`. Kaartgegevens houden de licentie van hun bron.
