@@ -9,7 +9,7 @@ Versie 1.3.0, 35 MB. Gemaakt door Jan Willem Hengeveld voor de [Openworld Engine
 
 ## Spelen
 
-Klik op de knop, of open het spel en kies bij Instellingen "Bijwerken of iets toevoegen", dan "Stad of spel van iemand anders toevoegen". Vul `jwhengeveld/openworld-ijsselstein` in.
+Klik op de knop, of open het spel, kies bij Instellingen "Steden, spellen en uitbreidingen beheren" en dan "Zelf toevoegen via GitHub". Vul `jwhengeveld/openworld-ijsselstein` in.
 
 Dit pakket bevat eigen code. Die draait in het spel bij de speler en kan alles wat het spel kan. De speler ziet dat voor het toevoegen en kan de code bij Instellingen uitzetten.
 
@@ -44,3 +44,30 @@ Meer hierover: [het formaat van een pakket](https://github.com/jwhengeveld/openw
 - beelden: zie LICENSE
 
 Zie ook `LICENSE`. Kaartgegevens houden de licentie van hun bron.
+
+---
+
+## English
+
+All of IJsselstein, with the old town centre, the two St Nicholas churches, De Windotter windmill, tram 21 and the tall TV mast.
+
+Version 1.3.0, 35 MB. Made by Jan Willem Hengeveld for the [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
+
+### Playing
+
+Use the button above, or open the game, go to Settings, "Manage cities, games and extensions", then "Add your own from GitHub" and enter `jwhengeveld/openworld-ijsselstein`.
+
+This package contains its own code. It runs in the player's game and can do everything the game can. The player is told before adding it and can switch it off.
+
+### How this works with the engine
+
+This repository holds only the city; the game itself, the Openworld Engine, lives elsewhere. `pack.json` lists every file with its size and SHA-256 checksum. The game reads that list first, downloads only what it does not have yet, checks each file and stores it on the player's device. A higher `version` (`versie`) is offered as an update. `engineMin` is the oldest engine version this works with.
+
+More: [package format](https://github.com/jwhengeveld/openworld-engine/blob/main/docs/en/PACKAGES.md) and [the catalogue](https://github.com/jwhengeveld/openworld-engine/blob/main/docs/en/CATALOGUE.md).
+
+### For the maker
+
+1. Change what you like and raise `versie` in `pack.json`.
+2. In the engine folder run `node tools/compileer.mjs uitgeven <this folder>` and then `node tools/compileer.mjs nakijken <this folder>`.
+3. Push and switch on GitHub Pages once (branch `main`, `/ (root)`). The package is then at `https://jwhengeveld.github.io/openworld-ijsselstein/`.
+4. Add the topic `openworld-stad` to the repository, so it shows up in the game's list of others. No approval is needed.
