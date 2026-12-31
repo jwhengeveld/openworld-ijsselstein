@@ -9,9 +9,9 @@
   "beschrijvingen": {
     "en": "All of IJsselstein, with the old town centre, the two St Nicholas churches, De Windotter windmill, tram 21 and the tall TV mast."
   },
-  "versie": "1.3.1",
+  "versie": "1.3.2",
   "engineMin": "2.4.1",
-  "engineMax": "2.6.3",
+  "engineMax": "2.7.1",
   "maker": {
     "naam": "Jan Willem Hengeveld",
     "github": "jwhengeveld"
@@ -34,7 +34,7 @@
   },
   "extra": {},
   "aantalBestanden": 167,
-  "totaalBytes": 34746616,
+  "totaalBytes": 34746623,
   "bestanden": [
     { "pad": "data/automix.json", "grootte": 1219, "hash": "6d014e4fbc449b84a112af58ef087d87e22231b4f7802ba62a7c5ae99a88d53a" },
     { "pad": "data/basis.bin", "grootte": 410523, "hash": "26d92d592d800c0fbfe684597a2ac1c17c7c0a26d7fe952f2e99fb3a61875f91" },
@@ -68,7 +68,7 @@
     { "pad": "data/t/-2_0.bin", "grootte": 272536, "hash": "242b9bb992646e38888a8bccf1a82885f4301f81ad005f0227b75413a091cba2" },
     { "pad": "data/t/-2_1.bin", "grootte": 264835, "hash": "cfac5e0f4b93c40e5b14dd2ecf6b788f28e45ca4bd30a9f4cd05aea411c74ce8" },
     { "pad": "data/t/-2_2.bin", "grootte": 276851, "hash": "3ee1bb62b6b94dbe56096fff0dd4b5bf6542a34b59810e069ed98d4f86b2f5a0" },
-    { "pad": "data/t/-2_3.bin", "grootte": 300199, "hash": "056beb25143dcdd5de7fe00d25b3ddb03fc5962611d47ee0675ec60e2d4193e7" },
+    { "pad": "data/t/-2_3.bin", "grootte": 300206, "hash": "6d797592534361ca04728aa82c08e189e2373e63c98f9e1f8b4433b3a82bb3cc" },
     { "pad": "data/t/-2_4.bin", "grootte": 117890, "hash": "4e4043151c78487ef35202045182b7f51e148be0d0aa3d6b73161a571c215167" },
     { "pad": "data/t/-3_-1.bin", "grootte": 195405, "hash": "80300e69b7d37ee4a6821151fb81abee64e7525e9363d25d3b298b84bcc73bf6" },
     { "pad": "data/t/-3_-2.bin", "grootte": 169123, "hash": "f213e549e5fa69f2863715a70895ca4558959bb9a8f92e65d73a5fb9059a818d" },
@@ -192,12 +192,12 @@
     { "pad": "data/ver_0_1.bin", "grootte": 5708, "hash": "5c06dbe97631cffa3afd91aa328d8458baabf87170290395f38f5f8872558443" },
     { "pad": "data/water.bin", "grootte": 448624, "hash": "2b2bdb68e21af786e0203666c1128b1fd2be3e1a8a664284b3ed01bc727c1cb9" },
     { "pad": "data/winkels.json", "grootte": 48196, "hash": "69cda28e99e45f32b13151d3aa703ffc19cfcbd679da6070513ddf3d7bac1a38" },
-    { "pad": "data/world.json", "grootte": 140203, "hash": "e7e69544614d54643b8ea1c48710075cc3982c784a39ffd87ebb86f9b39f9307" },
+    { "pad": "data/world.json", "grootte": 140203, "hash": "2dc185689f225c39025e4756e846cd1230df7c3294d50d7212ae380cb2771082" },
     { "pad": "fun.js", "grootte": 3358, "hash": "4246878cd351bd22bb62a89e2201345cab81ab412cdbb33a9a6ee5e1c8d6ea0b" },
     { "pad": "oud.js", "grootte": 30391, "hash": "98c62a1c2551e4b235cddd881341c43dd8b2ccb1fa6ac63a7351da3034fb4b36" },
     { "pad": "praatjes.js", "grootte": 474, "hash": "5993415f82368e750c443fc80c1ef1d29bab331f02764b840b9a650c98e7c3e6" },
     { "pad": "stad.js", "grootte": 476, "hash": "bac5b05cf38fcdf4cd89f3320f398c5660b3eb9ad280848e3b77f36783070ee9" },
-    { "pad": "stad.json", "grootte": 27435, "hash": "b4e8d166ed9c196f1f1fc69e5136898adf283d9b1c49da5ad56e6ca539efafab" },
+    { "pad": "stad.json", "grootte": 27435, "hash": "830dc37bf423ea7a7b9e44a8fe6914b919ef469216b80dadf6d06b0e7101ce75" },
     { "pad": "stadtekst.js", "grootte": 2204, "hash": "4182a583e0f797b3c36cd0070de6a889f40a0c3756fe0093be16dc5a2757042b" },
     { "pad": "taal/en.js", "grootte": 14899, "hash": "0729a78af8cdd1d89f16413fd81615120a72528663c1b2ecc05692c9c4951965" },
     { "pad": "taal/index.js", "grootte": 273, "hash": "2319edec3e8255a5a6e676938a8d2e50689b53593f95ae808ac18bcbaa223af7" },

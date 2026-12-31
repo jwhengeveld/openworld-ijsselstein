@@ -5,7 +5,7 @@ Heel IJsselstein, met de oude binnenstad, de twee Nicolaaskerken, molen De Windo
 
 [![Speel deze stad](knop.svg)](https://jwhengeveld.github.io/openworld-engine/spel/?pakket=jwhengeveld/openworld-ijsselstein)
 
-Versie 1.3.1, 35 MB. Gemaakt door Jan Willem Hengeveld voor de [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
+Versie 1.3.2, 35 MB. Gemaakt door Jan Willem Hengeveld voor de [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
 
 ## Spelen
 
@@ -51,7 +51,7 @@ Zie ook `LICENSE`. Kaartgegevens houden de licentie van hun bron.
 
 All of IJsselstein, with the old town centre, the two St Nicholas churches, De Windotter windmill, tram 21 and the tall TV mast.
 
-Version 1.3.1, 35 MB. Made by Jan Willem Hengeveld for the [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
+Version 1.3.2, 35 MB. Made by Jan Willem Hengeveld for the [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
 
 ### Playing
 
